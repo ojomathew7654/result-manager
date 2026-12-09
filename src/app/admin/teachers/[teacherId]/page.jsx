@@ -52,7 +52,7 @@ const EditUser = ({ params }) => {
               });
             }
             return compressedFile;
-          })
+          }),
         );
 
         const uploadedImages = await startUpload(compressedFiles);
@@ -89,7 +89,7 @@ const EditUser = ({ params }) => {
       }
 
       alert(data.message);
-      router.push("/admin/users");
+      router.push("/admin/teachers");
     } catch (err) {
       console.log(err);
       alert("Error When Updating");
