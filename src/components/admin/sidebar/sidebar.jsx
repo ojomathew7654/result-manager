@@ -8,6 +8,7 @@ import {
   MdExpandLess,
   MdAddTask,
   MdOutlinePreview,
+  MdPublishedWithChanges,
 } from "react-icons/md";
 import { FaKey, FaRegEdit, FaUserInjured } from "react-icons/fa";
 import { IoMdPersonAdd, IoMdPrint } from "react-icons/io";
@@ -92,6 +93,11 @@ const Sidebar = () => {
     //   path: "/admin/move_student",
     //   icon: <IoMdPrint className={styles.icon} />,
     //   label: "moveToNextClass",
+    // },
+    // {
+    //   path: "/admin/change_class",
+    //   icon: <MdPublishedWithChanges className={styles.icon} />,
+    //   label: "Change Class",
     // },
     {
       path: "/admin/result-availability",
